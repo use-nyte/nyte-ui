@@ -40,7 +40,7 @@ jobs:
 
       - name: Run Release Please
         id: release
-        uses: googleapis/release-please-action@v5.0.1
+        uses: googleapis/release-please-action@v5.0.2
         with:
           token: ${{ steps.app.outputs.token }}
           config-file: release-please-config.json
